@@ -60,6 +60,7 @@ venv/
 _branding/
 _dev/
 _docs/
+_background/
 
 # Nested app repos tracked separately from the root repo
 modbots-backend/
