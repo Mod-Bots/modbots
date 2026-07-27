@@ -32,7 +32,6 @@ Start the backend:
 ```powershell
 Set-Location modbots-backend
 Copy-Item .env.example .env
-docker desktop enable model-runner
 docker compose up --build
 ```
 
