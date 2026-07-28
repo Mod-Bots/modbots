@@ -3,7 +3,7 @@
 <img src="assets/login-screen.png" alt="Mod Bots login screen">
 
 ![Monorepo](https://img.shields.io/badge/workspace-monorepo-7c3aed)
-![Version: 0.0.1-alpha](https://img.shields.io/badge/version-0.0.1--alpha-14b8a6)
+![Version: 0.0.1-beta](https://img.shields.io/badge/version-0.0.1--beta-14b8a6)
 ![Branch: release/v0.0.1-alpha](https://img.shields.io/badge/branch-release%2Fv0.0.1--alpha-64748b)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 ![Last commit](https://img.shields.io/github/last-commit/Mod-Bots/modbots/release/v0.0.1-alpha)
