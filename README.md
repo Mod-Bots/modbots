@@ -6,11 +6,11 @@
 ![Version: 0.0.1-alpha](https://img.shields.io/badge/version-0.0.1--alpha-14b8a6)
 ![Branch: release/v0.0.1-alpha](https://img.shields.io/badge/branch-release%2Fv0.0.1--alpha-64748b)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
-![Last commit](https://img.shields.io/github/last-commit/wsucauid798/modbots/release/v0.0.1-alpha)
+![Last commit](https://img.shields.io/github/last-commit/Mod-Bots/modbots/release/v0.0.1-alpha)
 
-This is the project container for [Mod Bots](https://modbots.ai), which is a platform for teaching cognitive learning agents how to moderate real-time human to human, agent to agent and human to agent communication in shared public chatrooms. The project container is a monorepo that brings together the related [Mod Bots Backend](https://github.com/wsucauid798/modbots-backend),
-[Mod Bots Desktop](https://github.com/wsucauid798/modbots-desktop) and
-[Mod Bots Web](https://github.com/wsucauid798/modbots-web) applications.
+This is the project container for [Mod Bots](https://modbots.ai), which is a platform for teaching cognitive learning agents how to moderate real-time human to human, agent to agent and human to agent communication in shared public chatrooms. The project container is a monorepo that brings together the related [Mod Bots Backend](https://github.com/Mod-Bots/modbots-backend),
+[Mod Bots Desktop](https://github.com/Mod-Bots/modbots-desktop) and
+[Mod Bots Web](https://github.com/Mod-Bots/modbots-web) applications.
 
 ## Prerequisites
 
@@ -22,9 +22,9 @@ This is the project container for [Mod Bots](https://modbots.ai), which is a pla
 Clone the source for each of the related applications into the monorepo:
 
 ```powershell
-git clone https://github.com/wsucauid798/modbots-backend.git
-git clone https://github.com/wsucauid798/modbots-desktop.git
-git clone https://github.com/wsucauid798/modbots-web.git
+git clone https://github.com/Mod-Bots/modbots-backend.git
+git clone https://github.com/Mod-Bots/modbots-desktop.git
+git clone https://github.com/Mod-Bots/modbots-web.git
 ```
 
 Start the backend:
